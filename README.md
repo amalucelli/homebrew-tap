@@ -36,3 +36,5 @@ brew update && brew upgrade --cask glean statusline steer
 ## License
 
 MIT
+
+dffy has moved to its own tap: `brew install --cask dffydev/tap/dffy`.
